@@ -1,0 +1,14 @@
+Flask
+Flask-CORS
+google-generativeai
+python-dotenv
+psutil
+pyautogui
+opencv-python
+pillow
+pyperclip
+keyboard
+mouse
+pygetwindow
+pytesseract
+SpeechRecognition
